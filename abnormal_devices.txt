@@ -1,0 +1,96 @@
+device_id,building,reason
+D0308,Science,repeated errors
+D0230,Science,low battery
+D0301,Science,repeated errors
+D0303,Science,repeated errors
+D0304,Science,repeated errors
+D0306,Science,repeated errors
+D0001,Library,repeated errors, repeated high temperature
+D0309,Science,repeated errors
+D0307,Science,repeated errors
+D0310,Science,repeated errors
+D0314,Science,repeated errors
+D0109,Engineering,repeated errors
+D0103,Library,repeated errors
+D0221,Science,low battery
+D0006,Library,repeated errors, repeated high temperature
+D0311,Science,repeated errors
+D0312,Science,repeated errors
+D0228,Science,low battery
+D0106,Library,repeated errors
+D0235,Science,low battery
+D0009,Library,low battery, repeated errors, repeated high temperature
+D0227,Science,low battery
+D0313,Science,repeated errors
+D0007,Library,repeated errors, repeated high temperature
+D0223,Science,low battery
+D0226,Science,low battery
+D0110,Engineering,repeated errors
+D0224,Science,low battery
+D0232,Science,low battery
+D0233,Science,low battery
+D0002,Library,repeated errors, repeated high temperature
+D0302,Science,repeated errors
+D0010,Library,repeated errors, repeated high temperature
+D0101,Library,repeated errors
+D0107,Library,repeated errors
+D0315,Science,repeated errors
+D0270,Science,low battery, repeated errors
+D0104,Library,repeated errors
+D0229,Science,low battery
+D0234,Science,low battery
+D0108,Library,repeated errors
+D0222,Science,low battery
+D0179,Engineering,low battery
+D0231,Science,low battery
+D0420,Business,repeated errors
+D0225,Science,low battery
+D0102,Library,repeated errors
+D0005,Library,repeated high temperature
+D0004,Library,repeated errors, repeated high temperature
+D0003,Library,repeated errors, repeated high temperature
+D0008,Library,repeated errors, repeated high temperature
+D0044,Library,low battery
+D0513,Arts,low battery
+D0494,Arts,low battery
+D0252,Science,repeated errors
+D0105,Library,repeated errors
+D0146,Engineering,repeated errors
+D0290,Science,low battery, repeated errors
+D0436,Arts,low battery
+D0038,Library,repeated errors
+D0342,Business,low battery
+D0166,Engineering,low battery
+D0124,Engineering,low battery
+D0614,SportsCentre,low battery
+D0604,SportsCentre,low battery
+D0380,Business,low battery
+D0620,SportsCentre,low battery
+D0274,Science,low battery
+D0305,Science,repeated errors
+D0201,Engineering,low battery
+D0330,Business,repeated errors
+D0283,Science,repeated errors
+D0440,Arts,repeated errors
+D0516,Arts,repeated errors
+D0245,Science,repeated errors
+D0167,Engineering,repeated errors
+D0341,Business,repeated errors
+D0525,Arts,repeated errors
+D0090,Library,repeated errors
+D0164,Engineering,repeated errors
+D0259,Science,repeated errors
+D0048,Library,low battery
+D0435,Arts,repeated errors
+D0382,Business,repeated errors
+D0095,Library,repeated errors
+D0256,Science,low battery, repeated errors
+D0209,Engineering,repeated errors
+D0413,Business,repeated errors
+D0431,Business,repeated errors
+D0373,Business,repeated errors
+D0296,Science,repeated errors
+D0022,Library,repeated errors
+D0597,SportsCentre,repeated errors
+D0190,Engineering,repeated errors
+D0519,Arts,repeated errors
